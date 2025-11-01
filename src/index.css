@@ -1,0 +1,103 @@
+/* src/index.css */
+
+:root{
+  --bg: #f6f8fa;
+  --card: #ffffff;
+  --accent: #0b5fff;
+  --muted: #6b7280;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Inter, system-ui, Arial, sans-serif;
+  background: var(--bg);
+  color: #111827;
+  padding: 24px;
+}
+
+.container {
+  max-width: 760px;
+  margin: 24px auto;
+  background: transparent;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 6px 18px rgba(15,23,42,0.06);
+}
+
+.header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:12px;
+}
+.title { font-size:1.25rem; font-weight:600; }
+.small { color: var(--muted); font-size:0.9rem; }
+
+.add-form {
+  display:flex;
+  gap:8px;
+  margin-bottom:12px;
+}
+.add-form input[type="text"]{
+  flex:1;
+  padding:10px 12px;
+  border-radius:8px;
+  border:1px solid #e6e9ef;
+  font-size:1rem;
+}
+.add-form button{
+  padding:10px 14px;
+  border-radius:8px;
+  border:none;
+  background:var(--accent);
+  color:white;
+  cursor:pointer;
+  font-weight:600;
+}
+
+.task-list { display:flex; flex-direction:column; gap:8px; }
+.task-item {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:10px;
+  border-radius:10px;
+  border:1px solid #f0f2f5;
+  background:#fff;
+}
+.task-item .text { flex:1; }
+.task-item .text.done { text-decoration:line-through; color:var(--muted); }
+.task-actions { display:flex; gap:8px; align-items:center; }
+.icon-btn{
+  background:transparent;
+  border: none;
+  cursor:pointer;
+  padding:6px;
+  border-radius:6px;
+}
+.edit-input {
+  padding:8px 10px;
+  border-radius:8px;
+  border:1px solid #e6e9ef;
+}
+.footer {
+  margin-top:14px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  color: var(--muted);
+  font-size:0.95rem;
+}
+.filter-btn {
+  border:1px solid #e6e9ef;
+  padding:6px 10px;
+  border-radius:8px;
+  background:transparent;
+  cursor:pointer;
+}
+.filter-btn.active { background: #eef4ff; border-color: #d6e4ff; }
